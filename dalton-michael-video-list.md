@@ -100,6 +100,7 @@ YouTube: [@daltonplusmichael](https://youtube.com/@daltonplusmichael)
 | 41 | Do Investors Help? | Nov 2, 2026 |
 | 42 | Postmortem on a Dead Startup | Nov 9, 2026 |
 | 43 | Why Your Startup Shouldn’t Hire Like Google | Nov 16, 2026 |
+| 44 | How To Talk To Customers | Nov 23, 2026 |
 Note: May have a few earlier episodes not captured from Spotify pagination.
 
 ## C. Dalton Caldwell -- Solo YC Videos
